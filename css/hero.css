@@ -65,6 +65,12 @@
   }
 }
 
+@media screen and (min-width: 1158px) {
+  .hero-title {
+    margin-bottom: 48px;
+  }
+}
+
 .hero-btn {
   display: inline-block;
   min-width: 169px;
